@@ -30,7 +30,7 @@ import html as html_lib
 # ==========================================
 st.set_page_config(page_title="自動振り分けシステム", layout="wide", page_icon="⚡")
 
-GAS_URL = st.secrets.get("GAS_URL", "https://script.google.com/macros/s/AKfycbx3s90ow-zvsGQdlg-MGnKlITd14NOlZJN0Lp05oOU01QsQfkmr5Gnu-PoIoNgbP9NK/exec")
+GAS_URL = st.secrets.get("GAS_URL", "https://script.google.com/macros/s/AKfycbwQbR6DII3RSTvyjPJav86Nb1u1ejR8pl0vblWUY-aN1gFaIqadag1ddHDXnXGNGAF-Tw/exec")
 
 if "selected_user" not in st.session_state:
     st.session_state.selected_user = "柿木田" 
